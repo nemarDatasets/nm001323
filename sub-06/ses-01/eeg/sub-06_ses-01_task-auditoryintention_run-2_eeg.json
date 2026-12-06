@@ -1,0 +1,19 @@
+{
+  "TaskName": "Auditory intention decoding (auditory BCI with tagged stimuli)",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2952.938,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 126,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 2,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Auditory brain-computer interface sessions with option and target stimuli presented raw or tagged by amplitude modulation (AM), frequency modulation (FM) or binaural beats, with attention checks, resting-state eyes-open and eyes-closed blocks, and breaks (trigger codes in the Zenodo record description; study 'Auditory Tagging: Improving Performance of Auditory Brain-Computer Interfaces by Modulating Stimuli')."
+}

@@ -1,0 +1,21 @@
+{
+  "Name": "Auditory Intention Decoding (AID) dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Žák, Michal Robert",
+    "Grosse-Wentrup, Moritz"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.15332758",
+      "URL": "https://zenodo.org/records/15332758"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/15332758"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
