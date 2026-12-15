@@ -1,10 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Auditory Intention Decoding (AID) dataset",
+  "description": "EEG recordings from 11 participants performing an auditory intention decoding task, collected for a study on auditory tagging to improve auditory brain-computer interfaces by modulating stimuli. The dataset includes 13 BrainVision recordings (about 13.2 hours in total) sampled at 1000 Hz. Stimulus triggers cover prompts, stimulus onsets and offsets, and resting-state periods. Stimulus conditions include raw, amplitude-modulated, frequency-modulated and binaural stimuli.",
+  "methods_description": "EEG was recorded with a Brain Products system at a 1000 Hz sampling rate during an auditory attention task. Event markers encode prompts, options and targets under raw, AM, FM and binaural stimulus conditions. Eyes-open and eyes-closed resting-state periods and attention checks were also marked.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Žák, Michal Robert": {},
     "Grosse-Wentrup, Moritz": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "auditory stimuli"
+    },
+    {
+      "term": "intention decoding"
+    },
+    {
+      "term": "auditory tagging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15332758",
@@ -22,14 +47,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Auditory Intention Decoding (AID) dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "22.72 GB (28 files)"
   ],
@@ -43,24 +65,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 11 participants performing an auditory intention decoding task, collected to study auditory brain-computer interfaces. The dataset accompanies a study on auditory tagging, in which stimuli are modulated (e.g., amplitude modulation, frequency modulation, binaural) to improve BCI performance. It contains 13 BrainVision EEG recordings (about 13.2 hours in total) sampled at 1000 Hz, with stimulus triggers documented in the events files.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz during an auditory intention task. Trigger codes mark prompts, stimuli, attention checks, resting-state eyes-open and eyes-closed periods, and the raw, AM, FM and binaural stimulus conditions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "auditory attention"
-    },
-    {
-      "term": "auditory tagging"
-    },
-    {
-      "term": "intention decoding"
-    }
-  ],
-  "source_hash": "f9a8ee0f75bc00f947c7445113405d8ffc6277be8577f6dc9f3d0887b1c75e23"
+  "source_hash": "4af4ef08dd2fbd49b1cd6189002ab43ff2408c0bf10cd9165adc3956f133448f"
 }
