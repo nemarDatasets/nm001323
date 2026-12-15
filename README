@@ -41,3 +41,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## Ethics
 
 No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+
+## Ethics
+
+exempt: no ethics approval statement was found in the upstream registry record or linked publication.

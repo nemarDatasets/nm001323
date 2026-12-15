@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Žák, Michal Robert",
+    "\u017d\u00e1k, Michal Robert",
     "Grosse-Wentrup, Moritz"
   ],
   "SourceDatasets": [
@@ -17,5 +17,8 @@
     "https://zenodo.org/records/15332758"
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "exempt: no ethics approval statement was found in the upstream registry record or linked publication."
+  ]
 }
