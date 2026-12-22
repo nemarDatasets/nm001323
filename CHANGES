@@ -1,3 +1,6 @@
+1.0.3	2026-12-22
+  - Scrubbed environment note in derivatives/neuralreport/summary.json and bumped Version to 1.0.3.
+
 1.0.2	2026-12-22
   - Added verified University of Vienna Ethics Committee approval (06.05.2024, reference number 01151) from the accompanying master thesis (repositorium.meduniwien.ac.at/obvumwhs/content/titleinfo/11238767, Appendix D) and linked the IEEE SMC 2025 paper DOI.
   - Standardized event value integers across all 13 *_events.tsv files to match the canonical Zenodo 15332758 trigger codes (1-200) and documented all observed codes in *_events.json and README.md.

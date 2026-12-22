@@ -7,7 +7,7 @@
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
   "neuralreport_mode": "metadata_timeline_qc",
-  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in .venv-neuroai)); falling back to metadata+timeline QC",
+  "route_note": "metadata+timeline QC",
   "n_subjects": 11,
   "n_recordings": 13,
   "n_recordings_discovered": 13,
