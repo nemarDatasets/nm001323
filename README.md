@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001323-blue)](https://doi.org/10.82901/nemar.nm001323)
+
 # Auditory Intention Decoding (AID) dataset
 
 ## Overview
