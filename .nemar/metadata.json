@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Intention Decoding (AID) dataset",
-  "description": "EEG dataset for the Auditory Intention Decoding (AID) paradigm, an auditory brain-computer interface approach. Eleven participants listened to spoken three-digit numbers, presented unmodulated or tagged with amplitude modulation, frequency modulation, or binaural beats, while silently attending to a prompted target number. Recordings were made with 128 channels at 1000 Hz and include attention-check responses and eyes-open and eyes-closed resting-state baselines.",
-  "methods_description": "Continuous 128-channel EEG (126 scalp channels plus 2 auxiliary audio channels) was recorded at 1000 Hz with a Bittium NeurOne Tesla amplifier and an EasyCap cap in an acoustically and RF-shielded cabin, then exported to BrainVision format. Participants attended to a prompted target number in a sequence of spoken options and pressed the spacebar on invalid-sentence attention checks. Eyes-open and eyes-closed resting-state blocks were also recorded.",
+  "description": "A 128-channel EEG dataset for auditory intention decoding in a brain-computer interface paradigm. Eleven participants listened to spoken three-digit numbers, either unmodulated or tagged with amplitude modulation, frequency modulation, or binaural beats, while silently attending to a prompted target number. The recordings also include attention checks and eyes-open and eyes-closed resting-state baselines.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Bittium NeurOne Tesla amplifier and a 128-channel EasyCap cap (126 EEG channels plus 2 auxiliary audio channels) inside an acoustically and RF-shielded cabin. Participants attended to a prompted target number in sequences of spoken options and pressed the spacebar on occasional invalid-sentence attention checks. Data were exported to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,21 +15,21 @@
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "auditory attention"
     },
     {
-      "term": "intention decoding"
-    },
-    {
       "term": "auditory tagging"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "intention decoding"
+    },
+    {
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e5b01397cc277cabacc7d48b8be5631785d942d0e1ac3e5659d9949fd10011f1"
+  "source_hash": "3df898cc13fd404fcc95546c3818739cb4de6f3dd2ba49d246e5bf4cf57bcb4d"
 }
