@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Intention Decoding (AID) dataset",
-  "description": "A 128-channel EEG dataset for auditory intention decoding in a brain-computer interface paradigm. Eleven participants listened to spoken three-digit numbers, either unmodulated or tagged with amplitude modulation, frequency modulation, or binaural beats, while silently attending to a prompted target number. The recordings also include attention checks and eyes-open and eyes-closed resting-state baselines.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Bittium NeurOne Tesla amplifier and a 128-channel EasyCap cap (126 EEG channels plus 2 auxiliary audio channels) inside an acoustically and RF-shielded cabin. Participants attended to a prompted target number in sequences of spoken options and pressed the spacebar on occasional invalid-sentence attention checks. Data were exported to BrainVision format.",
+  "description": "A 128-channel EEG dataset for auditory intention decoding in brain-computer interfaces. Eleven participants listened to spoken three-digit numbers, either unmodulated or modulated with amplitude modulation, frequency modulation, or binaural beat tagging, while silently attending to a prompted target number. Recordings also include attention-check responses and eyes-open and eyes-closed resting-state baselines.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Bittium NeurOne Tesla amplifier and a 128-channel EasyCap cap (126 EEG channels plus 2 auxiliary audio channels) inside an acoustically and RF-shielded cabin. The data were exported to BrainVision format. Participants attended to a prompted target number among sequentially presented spoken options and pressed the spacebar on occasional invalid-sentence attention checks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,6 +17,7 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -72,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3df898cc13fd404fcc95546c3818739cb4de6f3dd2ba49d246e5bf4cf57bcb4d"
+  "source_hash": "8ba596bdbf41ed298ba555916ddf75430ffeafc3c37c2eef0278fc3be86260dc"
 }
