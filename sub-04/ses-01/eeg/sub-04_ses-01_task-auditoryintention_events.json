@@ -1,19 +1,75 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Event onset time relative to the first sample of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (1 sample / 0.001 s for impulse BrainVision trigger markers).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample offset of the event at 1000 Hz."
+  },
+  "value": {
+    "Description": "Canonical integer stimulus trigger code from the upstream BrainVision marker (S <N>) matching the Zenodo 15332758 trigger table.",
+    "Levels": {
+      "1": "INTRODUCTION: Experiment introduction screen/phase",
+      "2": "EXPERIMENT_INTRODUCTION: Main experiment introduction",
+      "3": "EXPERIMENT: Start of main experiment block",
+      "4": "BREAK_START: Start of rest break between blocks",
+      "5": "OUTRO: End of experiment outro",
+      "6": "EXAMPLE: Example practice block",
+      "7": "EXAMPLE_INTRODUCTION: Example practice block introduction",
+      "8": "ATTENTION_CHECK: Attention check prompt",
+      "20": "RESTING_STATE_EYES_OPEN_INTRODUCTION: Eyes-open resting-state introduction",
+      "21": "RESTING_STATE_EYES_OPEN: Eyes-open resting-state block",
+      "22": "RESTING_STATE_EYES_CLOSED_INTRODUCTION: Eyes-closed resting-state introduction",
+      "23": "RESTING_STATE_EYES_CLOSED: Eyes-closed resting-state block",
+      "50": "OPTION_START_RAW: Non-target spoken option onset (Raw unmodulated)",
+      "51": "OPTION_START_AM: Non-target spoken option onset (Amplitude Modulation tagger)",
+      "52": "OPTION_START_FM: Non-target spoken option onset (Frequency Modulation tagger)",
+      "56": "OPTION_START_BINAURAL: Non-target spoken option onset (Binaural beat tagger)",
+      "69": "OPTION_END: Non-target spoken option offset",
+      "70": "TARGET_START_RAW: Attended target spoken option onset (Raw unmodulated)",
+      "71": "TARGET_START_AM: Attended target spoken option onset (Amplitude Modulation tagger)",
+      "72": "TARGET_START_FM: Attended target spoken option onset (Frequency Modulation tagger)",
+      "76": "TARGET_START_BINAURAL: Attended target spoken option onset (Binaural beat tagger)",
+      "89": "TARGET_END: Attended target spoken option offset",
+      "100": "NEW_PROMPT: New target-number prompt onset",
+      "101": "NEW_STIMULUS: Spoken stimulus sequence onset",
+      "102": "END_STIMULUS: Spoken stimulus sequence offset",
+      "120": "ATTENTION_CHECK_ACTION: Participant spacebar response to attention check"
     }
+  },
+  "trial_type": {
+    "Description": "Original BrainVision marker type and description (Stimulus/S <N>).",
+    "Levels": {
+      "Stimulus/S  1": "INTRODUCTION: Experiment introduction screen/phase",
+      "Stimulus/S  2": "EXPERIMENT_INTRODUCTION: Main experiment introduction",
+      "Stimulus/S  3": "EXPERIMENT: Start of main experiment block",
+      "Stimulus/S  4": "BREAK_START: Start of rest break between blocks",
+      "Stimulus/S  5": "OUTRO: End of experiment outro",
+      "Stimulus/S  6": "EXAMPLE: Example practice block",
+      "Stimulus/S  7": "EXAMPLE_INTRODUCTION: Example practice block introduction",
+      "Stimulus/S  8": "ATTENTION_CHECK: Attention check prompt",
+      "Stimulus/S 20": "RESTING_STATE_EYES_OPEN_INTRODUCTION: Eyes-open resting-state introduction",
+      "Stimulus/S 21": "RESTING_STATE_EYES_OPEN: Eyes-open resting-state block",
+      "Stimulus/S 22": "RESTING_STATE_EYES_CLOSED_INTRODUCTION: Eyes-closed resting-state introduction",
+      "Stimulus/S 23": "RESTING_STATE_EYES_CLOSED: Eyes-closed resting-state block",
+      "Stimulus/S 50": "OPTION_START_RAW: Non-target spoken option onset (Raw unmodulated)",
+      "Stimulus/S 51": "OPTION_START_AM: Non-target spoken option onset (Amplitude Modulation tagger)",
+      "Stimulus/S 52": "OPTION_START_FM: Non-target spoken option onset (Frequency Modulation tagger)",
+      "Stimulus/S 56": "OPTION_START_BINAURAL: Non-target spoken option onset (Binaural beat tagger)",
+      "Stimulus/S 69": "OPTION_END: Non-target spoken option offset",
+      "Stimulus/S 70": "TARGET_START_RAW: Attended target spoken option onset (Raw unmodulated)",
+      "Stimulus/S 71": "TARGET_START_AM: Attended target spoken option onset (Amplitude Modulation tagger)",
+      "Stimulus/S 72": "TARGET_START_FM: Attended target spoken option onset (Frequency Modulation tagger)",
+      "Stimulus/S 76": "TARGET_START_BINAURAL: Attended target spoken option onset (Binaural beat tagger)",
+      "Stimulus/S 89": "TARGET_END: Attended target spoken option offset",
+      "Stimulus/S100": "NEW_PROMPT: New target-number prompt onset",
+      "Stimulus/S101": "NEW_STIMULUS: Spoken stimulus sequence onset",
+      "Stimulus/S102": "END_STIMULUS: Spoken stimulus sequence offset",
+      "Stimulus/S120": "ATTENTION_CHECK_ACTION: Participant spacebar response to attention check"
+    }
+  }
 }

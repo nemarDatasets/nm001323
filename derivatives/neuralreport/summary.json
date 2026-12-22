@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-06T18:26:43+00:00",
-  "dataset_id": "bids",
+  "dataset_id": "nm001323",
   "dataset_title": "Auditory Intention Decoding (AID) dataset",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -249,8 +249,6 @@
         "config": 0.3264878839254379,
         "runtime": 0.0002481043338775635
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,

@@ -1,6 +1,6 @@
 {
   "TaskName": "Auditory intention decoding (auditory BCI with tagged stimuli)",
-  "Manufacturer": "Brain Products",
+  "Manufacturer": "Bittium",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
@@ -15,5 +15,7 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 2,
   "TriggerChannelCount": 0,
-  "TaskDescription": "Auditory brain-computer interface sessions with option and target stimuli presented raw or tagged by amplitude modulation (AM), frequency modulation (FM) or binaural beats, with attention checks, resting-state eyes-open and eyes-closed blocks, and breaks (trigger codes in the Zenodo record description; study 'Auditory Tagging: Improving Performance of Auditory Brain-Computer Interfaces by Modulating Stimuli')."
+  "TaskDescription": "Auditory brain-computer interface sessions with option and target stimuli presented raw or tagged by amplitude modulation (AM), frequency modulation (FM) or binaural beats, with attention checks, resting-state eyes-open and eyes-closed blocks, and breaks (trigger codes in the Zenodo record description; study 'Auditory Tagging: Improving Performance of Auditory Brain-Computer Interfaces by Modulating Stimuli').",
+  "ManufacturersModelName": "NeurOne Tesla",
+  "EEGCapManufacturersModelName": "EasyCap"
 }

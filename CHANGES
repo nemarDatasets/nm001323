@@ -1,11 +1,10 @@
-1.0.1 2026-12-15
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+1.0.2	2026-12-22
+  - Added verified University of Vienna Ethics Committee approval (06.05.2024, reference number 01151) from the accompanying master thesis (repositorium.meduniwien.ac.at/obvumwhs/content/titleinfo/11238767, Appendix D) and linked the IEEE SMC 2025 paper DOI.
+  - Standardized event value integers across all 13 *_events.tsv files to match the canonical Zenodo 15332758 trigger codes (1-200) and documented all observed codes in *_events.json and README.md.
+  - Updated *_eeg.json hardware metadata to Bittium NeurOne Tesla with 128-channel EasyCap (126 EEG + 2 MISC Audio left/right at 1000.0 Hz), normalized LICENSE to official CC-BY-4.0 text, expanded README.md with complete channel/sampling/layout details, and set dataset_id in derivatives/neuralreport/summary.json.
 
-1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Auditory Intention Decoding (AID) dataset (DOI 10.5281/zenodo.15332758): recordings converted without altering the signals.
+1.0.1	2026-12-15
+  - Normalized SourceDatasets DOI to bare identifier and expanded dataset overview and conversion summary.
+
+1.0.0	2026-12-06
+  - Initial BIDS conversion of Auditory Intention Decoding (AID) dataset (DOI 10.5281/zenodo.15332758).
