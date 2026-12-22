@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Intention Decoding (AID) dataset",
-  "description": "EEG recordings from 11 participants performing an auditory intention decoding task, collected for a study on auditory tagging to improve auditory brain-computer interfaces by modulating stimuli. The dataset includes 13 BrainVision recordings (about 13.2 hours in total) sampled at 1000 Hz. Stimulus triggers cover prompts, stimulus onsets and offsets, and resting-state periods. Stimulus conditions include raw, amplitude-modulated, frequency-modulated and binaural stimuli.",
-  "methods_description": "EEG was recorded with a Brain Products system at a 1000 Hz sampling rate during an auditory attention task. Event markers encode prompts, options and targets under raw, AM, FM and binaural stimulus conditions. Eyes-open and eyes-closed resting-state periods and attention checks were also marked.",
+  "description": "EEG dataset for the Auditory Intention Decoding (AID) paradigm, an auditory brain-computer interface approach. Eleven participants listened to spoken three-digit numbers, presented unmodulated or tagged with amplitude modulation, frequency modulation, or binaural beats, while silently attending to a prompted target number. Recordings were made with 128 channels at 1000 Hz and include attention-check responses and eyes-open and eyes-closed resting-state baselines.",
+  "methods_description": "Continuous 128-channel EEG (126 scalp channels plus 2 auxiliary audio channels) was recorded at 1000 Hz with a Bittium NeurOne Tesla amplifier and an EasyCap cap in an acoustically and RF-shielded cabin, then exported to BrainVision format. Participants attended to a prompted target number in a sequence of spoken options and pressed the spacebar on invalid-sentence attention checks. Eyes-open and eyes-closed resting-state blocks were also recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +21,15 @@
       "term": "auditory attention"
     },
     {
-      "term": "auditory stimuli"
-    },
-    {
       "term": "intention decoding"
     },
     {
       "term": "auditory tagging"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -44,6 +46,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001323",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/smc58881.2025.11342539",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -65,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4af4ef08dd2fbd49b1cd6189002ab43ff2408c0bf10cd9165adc3956f133448f"
+  "source_hash": "e5b01397cc277cabacc7d48b8be5631785d942d0e1ac3e5659d9949fd10011f1"
 }
