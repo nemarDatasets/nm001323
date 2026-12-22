@@ -23,5 +23,6 @@
   "HowToAcknowledge": "Please cite the Zenodo dataset (https://doi.org/10.5281/zenodo.15332758) and Žák & Grosse-Wentrup (2025), 'Auditory Tagging: Improving Performance of Auditory Brain-Computer Interfaces by Modulating Stimuli', IEEE SMC (https://doi.org/10.1109/smc58881.2025.11342539).",
   "EthicsApprovals": [
     "The experiments conducted as part of this study were approved by the ethics committee of the University of Vienna on 06.05.2024. Decision of the Ethics Committee reference number: 01151. (Source: Michal Robert Žák, Master Thesis 'Towards an intention decoding auditory BCI', Medical University of Vienna repository https://repositorium.meduniwien.ac.at/obvumwhs/content/titleinfo/11238767, Appendix D; accompanying Žák & Grosse-Wentrup 2025, doi:10.1109/smc58881.2025.11342539)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001323"
 }
